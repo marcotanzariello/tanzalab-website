@@ -1,0 +1,138 @@
+:root {
+  --background: #292b37;
+  --surface: #242631;
+
+  --text: #D0D5DF;
+  --muted: #A4ABBA;
+  --accent: #9CBFE8;
+
+  --border: #3a3d4d;
+
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: var(--background);
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 1000px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 40px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  padding: 10px 0;
+}
+
+.brand {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-decoration: none;
+  color: inherit;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 {
+  font-size: clamp(36px, 6vw, 64px);
+  letter-spacing: -2px;
+  margin: 0 0 24px;
+}
+
+p {
+  max-width: 580px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #666;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 24px 0;
+  border-top: 1px solid #ddd;
+  font-size: 13px;
+  color: #777;
+}
+
+footer nav {
+  display: flex;
+  gap: 24px;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  color: #000;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 24px;
+  }
+}
+
+/* Secondary pages */
+
+.content-page {
+  flex: 1;
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 75px 28px 110px;
+}
+
+.content-page h1 {
+  font-size: clamp(34px, 5vw, 48px);
+  font-weight: 300;
+  line-height: 1.2;
+  margin: 0 0 18px;
+}
+
+.content-page h2 {
+  font-size: 22px;
+  font-weight: 500;
+  margin: 38px 0 10px;
+}
+
+.content-page p {
+  font-size: 16px;
+  color: var(--muted);
+  line-height: 1.75;
+  margin: 0 0 18px;
+}
+
+.content-page .lead {
+  font-size: 20px;
+  color: var(--text);
+}
+
+.content-page .page-meta {
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .content-page {
+    padding: 50px 24px 80px;
+  }
+}

@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tanzalab Backup is a private encrypted backup integration using Rclone and Google Drive.">
+  <title>Tanzalab Backup — Tanzalab</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="navigation">
+      <a class="brand" href="../">Tanzalab</a>
+      <nav aria-label="Main navigation">
+        <a href="../">Home</a>
+        <a href="./" aria-current="page">Backup</a>
+        <a href="../privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="content-page">
+    <h1>Tanzalab Backup</h1>
+
+    <p class="lead">
+      Private, encrypted infrastructure backups.
+    </p>
+
+    <h2>Overview</h2>
+    <p>
+      Tanzalab Backup is a non-commercial, privately
+      operated backup integration designed to securely
+      store infrastructure configuration backups.
+    </p>
+
+    <h2>How it works</h2>
+    <p>
+      Restic encrypts backup data before it is uploaded
+      to Google Drive through Rclone.
+    </p>
+
+    <p>
+      Google OAuth is used to authorize access to the
+      administrator's Google Drive account.
+      The integration is not available as a public service.
+    </p>
+
+    <h2>Data access</h2>
+    <p>
+      The integration uses the Google Drive API with the
+      drive.file permission, allowing it to manage files
+      created or opened through the application.
+    </p>
+
+    <p>
+      See the <a href="../privacy/">Privacy Policy</a>
+      for details about data handling.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <span>© Tanzalab</span>
+      <nav aria-label="Footer navigation">
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy Policy</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
