@@ -1,41 +1,84 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-        content="Tanzalab is an independent technology laboratory focused on digital autonomy, privacy and self-hosting.">
+  <meta name="description" content="Tanzalab is an independent technology laboratory focused on digital autonomy, privacy and self-hosting.">
 
   <title>Tanzalab — Digital Independence</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
-  <div class="container">
+  <header class="site-header">
+    <div class="navigation">
+      <a class="brand" href="./">Tanzalab</a>
 
-    <header>
-      <a class="brand" href="./">TANZALAB</a>
-    </header>
+      <nav aria-label="Main navigation">
+        <a href="./" aria-current="page">Home</a>
+        <a href="./oauth/">Backup</a>
+        <a href="./privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
 
-    <main>
+  <main class="hero">
+    <aside class="identity">
+      <div class="emblem" aria-hidden="true">
+        <span>T</span>
+      </div>
+
+      <h2>Tanzalab</h2>
+      <p>Independent Technology Laboratory</p>
+
+      <div class="identity-tags">
+        Privacy · Self-hosting · Open Source
+      </div>
+    </aside>
+
+    <section class="introduction">
       <h1>Digital independence.</h1>
 
-      <p>
-        Tanzalab is an independent technology laboratory
-        focused on digital autonomy, privacy, self-hosting
-        and control over personal data.
+      <p class="lead">
+        Tanzalab is an independent, non-commercial
+        technology laboratory focused on digital autonomy,
+        privacy, and self-hosted infrastructure.
       </p>
-    </main>
 
-    <footer>
+      <p>
+        The project explores open technologies and
+        practical approaches to maintaining greater
+        control over personal data.
+      </p>
+
+      <div class="details">
+        <div>
+          <h3>Focus</h3>
+          <p>Privacy, self-hosting and open technologies.</p>
+        </div>
+
+        <div>
+          <h3>Purpose</h3>
+          <p>Digital autonomy and independent infrastructure.</p>
+        </div>
+      </div>
+
+      <a class="project-link" href="./oauth/">
+        Tanzalab Backup <span aria-hidden="true">→</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
       <span>© Tanzalab</span>
 
       <nav aria-label="Footer navigation">
-        <a href="./oauth/">Tanzalab Backup</a>
-        <a href="./privacy/">Privacy</a>
+        <a href="./oauth/">Backup</a>
+        <a href="./privacy/">Privacy Policy</a>
       </nav>
-    </footer>
-
-  </div>
+    </div>
+  </footer>
 </body>
 </html>
