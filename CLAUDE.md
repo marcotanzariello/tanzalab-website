@@ -6,6 +6,10 @@ Le regole comuni a tutti gli agenti stanno in `agents/init.md`, incluso qui sott
 
 @agents/init.md
 
+La guida tecnica del repo, inclusa allo stesso modo:
+
+@agents/repo.md
+
 ## Regole solo per Claude
 
 - Usa branch con prefisso `claude/`, per esempio `claude/aggiorna-readme`. È il nome che le
