@@ -27,8 +27,6 @@ file d'ingresso, non qui.
 
 ## Perimetro del repository
 
-Questo repository contiene il sito statico di Tanzalab: la home (`index.html`, `style.css`), la
-privacy policy (`privacy/`) e la pagina `oauth/` di Tanzalab Backup. Lo scopo del sito, il
-pubblico e il modo in cui viene pubblicato non sono ancora documentati: segnalali come lacuna e
-non dedurli dal codice. Per ruoli e obiettivi dell'ecosistema rimanda a
-[tanzalab-home](https://github.com/marcotanzariello/tanzalab-home).
+Questo repository contiene il sito statico pubblico di Tanzalab: scopo e pagine nel
+[`README.md`](../README.md), struttura e vincoli in [`repo.md`](repo.md). Per ruoli e obiettivi
+dell'ecosistema rimanda a [tanzalab-home](https://github.com/marcotanzariello/tanzalab-home).

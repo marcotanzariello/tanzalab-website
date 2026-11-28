@@ -3,7 +3,7 @@
 Punto d'ingresso per gli agenti diversi da Claude, che parte invece da [`CLAUDE.md`](CLAUDE.md).
 
 Prima di tutto leggi [`agents/init.md`](agents/init.md): contiene le regole comuni a tutti gli
-agenti e vale come se fosse scritto qui.
+agenti e vale come se fosse scritto qui. Poi la guida tecnica [`agents/repo.md`](agents/repo.md).
 
 ## Regole solo per questo ingresso
 
