@@ -1,2 +1,5 @@
 # Impostazioni locali di Claude Code: non vanno nel repo
 .claude/settings.local.json
+
+# Il repo pubblico contiene solo il sito: la documentazione (.md) resta in locale
+*.md
