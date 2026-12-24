@@ -2,7 +2,7 @@
 
 Sito pubblico di Tanzalab. A lungo termine vuole essere il sito di presentazione dell'ecosistema
 Tanzalab. Oggi è una landing page molto basica: è nata perché la configurazione dell'applicazione
-Google OAuth usata dai backup automatici (Restic su Google Drive, per il codice di infrastruttura)
+Google OAuth usata dai backup manuali (Restic su Google Drive, per il codice di infrastruttura)
 richiedeva un sito.
 
 ## Pagine
